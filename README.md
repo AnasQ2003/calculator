@@ -1,3 +1,5 @@
+<div align="center">
+
 # 🧮 Calculator Mobile App — Premium Flutter Math Solver Application
 
 🎬 **Watch the Demo Video — Calculator Mobile App:** [https://youtube.com/shorts/vCtZsByFXH8](https://youtube.com/shorts/vCtZsByFXH8)
@@ -7,6 +9,8 @@
 [![Math Expressions](https://img.shields.io/badge/Math_Expressions-v3.0-blue.svg?style=flat-square&logo=flutter)](https://pub.dev/packages/math_expressions)
 
 Calculator Mobile App is a premium, feature-rich Flutter mathematical solver application. The platform features a stunning dark glassmorphic UI, custom animated button inputs, real-time expression parsing, and high-precision equation resolution.
+
+</div>
 
 ---
 
@@ -113,7 +117,7 @@ A complete visual walkthrough of the Calculator interface showcasing its onboard
 ```
 MIT License
 
-Copyright (c) Calculator---2026 AnasQ2003
+Copyright (c) Calculator Mobile App --- 2026 AnasQ2003
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
