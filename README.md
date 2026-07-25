@@ -117,7 +117,7 @@ A complete visual walkthrough of the Calculator interface showcasing its onboard
 ```
 MIT License
 
-Copyright (c) Calculator Mobile App --- 2026 AnasQ2003
+Copyright (c) Calculator Mobile App --- 2026 AnasQ2003🧮
 
 Permission is hereby granted, free of charge, to any person obtaining a copy
 of this software and associated documentation files (the "Software"), to deal
